@@ -1,0 +1,52 @@
+/**
+ * projeto-portfolio (c) by Jonatan Renan
+ * 
+ * projeto-portfolio is licensed under a
+ * Creative Commons Attribution 4.0 International License.
+ * 
+ * You should have received a copy of the license along with this
+ * work. If not, see <https://creativecommons.org/licenses/by/4.0/>.
+ */
+
+:root{
+    --fonte-titulo-bold: 'Orbitron-bold', Arial, sans-serif;
+    --fonte-titulo-semibold: 'Orbitron-semibold', Arial, sans-serif;
+    --fonte-texto-bold: 'Montserrat-bold' Arial, sans-serif;
+    --fonte-texto-regular: 'Montserrat-regular' Arial, sans-serif;
+
+    --cor-dourado-vitoriano: #D4AF37;
+    --cor-azul-tech: #1A1A2E;
+    --cor-violeta: #9B59B6;
+    --cor-preto-tech: #1E1E1E;
+    --cor-preto: #121212;
+    --cor-branco-tech: #F8F9FA;
+    --cor-azul-brilhante: #3373C4
+    
+}
+
+@font-face {
+    font-family: 'Orbitron-semibold';
+    src: url('../fonts/Orbitron/Orbitron-SemiBold.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Orbitron-bold';
+    src: url('../fonts/Orbitron/Orbitron-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Montserrat-regular';
+    src: url('../fonts/Montserrat/Montserrat-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Montserrat-bold';
+    src: url('../fonts/Montserrat/Montserrat-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}

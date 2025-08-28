@@ -1,0 +1,31 @@
+/**
+ * projeto-portfolio (c) by Jonatan Renan
+ * 
+ * projeto-portfolio is licensed under a
+ * Creative Commons Attribution 4.0 International License.
+ * 
+ * You should have received a copy of the license along with this
+ * work. If not, see <https://creativecommons.org/licenses/by/4.0/>.
+ */
+
+* {
+    padding: 0;
+    margin: 0;
+    border: none;
+    outline: none;
+    box-sizing: border-box;
+}
+
+ul, li{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+img{
+    max-width: 100%;
+}
